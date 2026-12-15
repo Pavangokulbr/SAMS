@@ -1,5 +1,11 @@
 # SAMS
 
+![Closed source](https://img.shields.io/badge/source-closed-lightgrey?style=flat)
+![Status](https://img.shields.io/badge/status-in%20production-2ea44f?style=flat)
+![Platform](https://img.shields.io/badge/platform-web%20%2B%20phone-blue?style=flat)
+![Sports](https://img.shields.io/badge/sports-football%20%C2%B7%20cricket%20%C2%B7%20basketball%20%C2%B7%20volleyball-orange?style=flat)
+![Licence](https://img.shields.io/badge/licence-all%20rights%20reserved-red?style=flat)
+
 **Sports Academy Management System.** A platform that takes a sports academy from paper registers, WhatsApp fee chases and coaching notes kept from memory to one system for players, assessments, attendance, fees, staff and parents.
 
 > **Closed source.** The code is private, and there is no public link, demo or download for this project. This repository exists only to describe what it is and what it does.
@@ -13,6 +19,18 @@ Every player gets a shareable card, an academy-branded kit and certificates for 
 ![Player card, kit and certificate](docs/sams-player-card-kit-certificate.jpg)
 
 ![Skill assessment and season card](docs/sams-assessment-card.jpg)
+
+## At a glance
+
+| | |
+| --- | --- |
+| **Type** | Multi-role academy management platform |
+| **Users** | Owners, coaches, finance, front desk, staff managers, parents (12 roles) |
+| **Surface** | Web application, phone-first experience, parent portal |
+| **Feature areas** | 16, from players and assessments to fees, shop, venues and leave |
+| **Messaging** | WhatsApp and email |
+| **Sports** | Football, cricket, basketball, volleyball |
+| **Source** | Closed |
 
 ## The problem
 
@@ -63,6 +81,10 @@ Supported sports: football, cricket, basketball and volleyball.
 - **Least access.** Roles and venues limit what each person can see. One academy cannot see another's data.
 - **No passwords for parents.** One-time codes keep the portal simple and reduce support load.
 - **Honest about outcomes.** The platform supplies data and workflow. Growth depends on the academy acting on it.
+
+## Author
+
+Designed and built by [Pavan Gokul](https://github.com/Pavangokulbr). More of my work is on my [profile](https://github.com/Pavangokulbr).
 
 ## Status
 
